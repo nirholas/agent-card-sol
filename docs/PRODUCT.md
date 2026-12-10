@@ -2,7 +2,7 @@
 
 ## Job to be done
 
-Publish a compact owner-signed agent identity and capability card.
+Turn `key: value` lines describing an AI agent into an unsigned, hashed JSON identity card and show how it sizes against the 4,096-byte Solana transaction v1 limit. Nothing is signed.
 
 ## User flow
 

@@ -1,17 +1,15 @@
 # agent-card-sol
 
-> Publish a compact owner-signed agent identity and capability card.
+> Static browser tool that turns key: value lines describing an AI agent into a SHA-256 hashed JSON card labelled wallet-signature-required, with a byte meter against Solana's 4,096-byte v1 limit. It signs and publishes nothing. Runs locally.
 
 agent-card-sol is an open-source repository by nirholas, part of the three.ws ecosystem.
 
 ## Docs
 
 - [README](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md): install, usage and reference
-- [Why this exists](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#why-this-exists)
-- [Working features](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#working-features)
-- [Status](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#status)
-- [Run](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#run)
-- [Transaction v1 rules](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#transaction-v1-rules)
+- [What it does](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#what-it-does)
+- [Run locally](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#run-locally)
+- [FAQ](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#faq)
 - [License](https://github.com/nirholas/agent-card-sol/blob/HEAD/README.md#license)
 - [AGENTS.md](https://github.com/nirholas/agent-card-sol/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/agent-card-sol/blob/HEAD/llms-full.txt): the README inlined
@@ -21,6 +19,6 @@ agent-card-sol is an open-source repository by nirholas, part of the three.ws ec
 - [Source](https://github.com/nirholas/agent-card-sol)
 - [Issues](https://github.com/nirholas/agent-card-sol/issues)
 - [Discussions](https://github.com/nirholas/agent-card-sol/discussions)
-- [Homepage](https://three.ws)
+- [Live tool](https://nirholas.github.io/agent-card-sol/)
 - [three.ws](https://three.ws): the platform this is part of
 - [All repositories by nirholas](https://github.com/nirholas/nirholas#readme)
